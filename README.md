@@ -1,11 +1,11 @@
-# 🚀 Hướng Dẫn Setup Nhanh - Ứng Dụng Quản Lý Người Dùng
+# Hướng Dẫn Setup Nhanh - Ứng Dụng Quản Lý Người Dùng
 
-## 📋 Yêu cầu hệ thống
+## Yêu cầu hệ thống
 - Node.js >= 18
 - Expo CLI
 - Firebase project
 
-## ⚡ Setup trong 5 phút
+## Setup trong 5 phút
 
 ### 1. Cài đặt dependencies
 ```bash
@@ -24,7 +24,7 @@ npm install
 2. **Firestore**: Create database (start in test mode)
 3. **Storage**: Enable storage và cập nhật Rules:
 
-**⚠️ QUAN TRỌNG - Storage Rules:**
+* QUAN TRỌNG - Storage Rules:**
 ```javascript
 rules_version = '2';
 service firebase.storage {
@@ -83,11 +83,11 @@ npm start
 2. Nhập email user → Cấp quyền
 
 ### Kiểm tra chức năng
-- ✅ Đăng ký/Đăng nhập
-- ✅ Upload ảnh đại diện  
-- ✅ Quản lý users (Admin)
-- ✅ Cấp quyền admin
-- ✅ Tìm kiếm, sửa, xóa users
+- Đăng ký/Đăng nhập
+- Upload ảnh đại diện  
+- Quản lý users (Admin)
+- Cấp quyền admin
+- Tìm kiếm, sửa, xóa users
 
 ## 🔧 Troubleshooting
 
@@ -119,11 +119,11 @@ npx expo start --clear
 npx expo start --clear
 ```
 
-## 📱 Platform Support
-- ✅ iOS (Simulator/Device)
-- ✅ Android (Emulator/Device)
-- ✅ Web Browser
-- ✅ Expo Go App
+## Platform Support
+- iOS (Simulator/Device)
+- Android (Emulator/Device)
+- Web Browser
+- Expo Go App
 
 
 ### File quan trọng cần hiểu:
